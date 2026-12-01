@@ -54,7 +54,7 @@ require (
 	github.com/go-co-op/gocron-redis-lock/v2 v2.2.1
 	github.com/go-co-op/gocron/v2 v2.23.2
 	github.com/go-crypt/crypt v0.14.15
-	github.com/go-faker/faker/v4 v4.12.0
+	github.com/go-faker/faker/v4 v4.12.1
 	github.com/go-json-experiment/json v1.27.2
 	github.com/go-kratos/kratos/v3 v3.0.0
 	github.com/go-openapi/inflect v1.0.1
@@ -104,9 +104,9 @@ require (
 	github.com/miekg/dns v1.1.73
 	github.com/minio/highwayhash v1.0.4
 	github.com/minio/minlz v1.3.1
-	github.com/montanaflynn/stats v0.14.0
+	github.com/montanaflynn/stats v0.15.0
 	github.com/nats-io/nats.go v1.56.0
-	github.com/ncruces/go-strftime v1.1.0
+	github.com/ncruces/go-strftime v1.2.0
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/nyaruka/phonenumbers v1.8.1
 	github.com/oklog/ulid/v2 v2.1.2
@@ -169,7 +169,7 @@ require (
 	github.com/valkey-io/valkey-go v1.0.80
 	github.com/valkey-io/valkey-go/valkeyhook v1.0.80
 	github.com/vmihailenco/msgpack/v5 v5.4.1
-	github.com/xtaci/kcp-go/v5 v5.7.10
+	github.com/xtaci/kcp-go/v5 v5.7.11
 	github.com/zeebo/xxh3 v1.1.1-0.20261118193009-e05079abbd7d
 	github.com/zitadel/passwap v0.13.0
 	gitlab.com/greyxor/slogor v1.7.1
@@ -185,7 +185,7 @@ require (
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/sys v0.50.0
 	golang.org/x/text v0.44.0
-	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2
+	google.golang.org/genproto/googleapis/api v0.0.0-20261130183617-828f6ef09496
 	google.golang.org/grpc v1.85.0
 	google.golang.org/protobuf v1.36.12
 	k8s.io/client-go v0.37.3
@@ -390,7 +390,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.52.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261118221215-c8830f628b3f // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	k8s.io/apimachinery v0.37.3 // indirect
