@@ -6,7 +6,7 @@ go 1.27.0
 
 require (
 	cel.dev/expr v0.26.0
-	connectrpc.com/connect v1.21.1
+	connectrpc.com/connect/v2 v2.2.0
 	filippo.io/csrf v0.2.1
 	github.com/42wim/httpsig v1.3.0
 	github.com/99designs/gqlgen v0.17.98
@@ -63,8 +63,8 @@ require (
 	github.com/go-test/deep v1.1.2
 	github.com/go-viper/mapstructure/v2 v2.5.0
 	github.com/goccy/go-json v0.12.0
-	github.com/gofiber/contrib/v3/monitor v1.2.9
-	github.com/gofiber/contrib/v3/otel v1.3.7
+	github.com/gofiber/contrib/v3/monitor v1.2.8
+	github.com/gofiber/contrib/v3/otel v1.3.6
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/google/flatbuffers v25.12.19+incompatible
@@ -105,7 +105,7 @@ require (
 	github.com/minio/minlz v1.3.2
 	github.com/montanaflynn/stats v0.15.0
 	github.com/nats-io/nats.go v1.56.0
-	github.com/ncruces/go-strftime v1.2.0
+	github.com/ncruces/go-strftime v1.2.1
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/nyaruka/phonenumbers v1.8.1
 	github.com/oklog/ulid/v2 v2.1.2
@@ -149,7 +149,7 @@ require (
 	github.com/sethvargo/go-limiter v1.2.0
 	github.com/sethvargo/go-password v0.4.0
 	github.com/sethvargo/go-retry v0.7.0
-	github.com/shamaton/msgpack/v3 v3.3.0
+	github.com/shamaton/msgpack/v3 v3.2.8
 	github.com/smartystreets/goconvey v1.8.1
 	github.com/sourcegraph/conc v0.3.0
 	github.com/spf13/cast v1.10.0
@@ -173,7 +173,7 @@ require (
 	github.com/zitadel/passwap v0.13.0
 	gitlab.com/greyxor/slogor v1.7.1
 	go.etcd.io/etcd/client/v3 v3.7.4
-	go.mongodb.org/mongo-driver/v2 v2.10.2
+	go.mongodb.org/mongo-driver/v2 v2.11.0
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	go.temporal.io/sdk v1.53.0
@@ -234,8 +234,8 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-redsync/redsync/v4 v4.18.0 // indirect
 	github.com/go-sql-driver/mysql v1.10.1 // indirect
-	github.com/gofiber/schema v1.11.1 // indirect
-	github.com/gofiber/utils/v2 v2.6.6 // indirect
+	github.com/gofiber/schema v1.10.2 // indirect
+	github.com/gofiber/utils/v2 v2.6.5 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/golang-sql/civil v0.0.0-20220223132316-b832511892a9 // indirect
