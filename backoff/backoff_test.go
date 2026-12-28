@@ -1,19 +1,20 @@
 package backoff
 
 import (
+	"context"
 	"testing"
 
-	"github.com/cenkalti/backoff/v4"
+	"github.com/cenkalti/backoff/v7"
 )
 
 func TestBackOff_1(t *testing.T) {
 	// An operation that may fail.
-	operation := func() error {
+	operation := func() (any, error) {
 		t.Log("Run operation")
-		return nil // or an error
+		return nil, nil // or an error
 	}
 
-	err := backoff.Retry(operation, backoff.NewExponentialBackOff())
+	_, err := backoff.Retry(context.Background(), operation, backoff.WithBackOff(backoff.NewExponentialBackOff()))
 	if err != nil {
 		// Handle error.
 		return
