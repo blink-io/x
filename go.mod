@@ -31,7 +31,7 @@ require (
 	github.com/blink-io/kratos-transport/transport/http3 v0.0.0-20260711044523-1d14c1b2d443
 	github.com/blink-io/opt v0.0.0-20250826090112-aa8ab860d240
 	github.com/bmatcuk/doublestar/v4 v4.10.9
-	github.com/brianvoe/gofakeit/v7 v7.20.5
+	github.com/brianvoe/gofakeit/v7 v7.20.6
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/carlmjohnson/requests v0.26.3
 	github.com/cenkalti/backoff/v7 v7.1.5
@@ -109,8 +109,8 @@ require (
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/nyaruka/phonenumbers v1.8.1
 	github.com/oklog/ulid/v2 v2.1.2
-	github.com/onsi/ginkgo/v2 v2.41.0
-	github.com/onsi/gomega v1.47.6
+	github.com/onsi/ginkgo/v2 v2.41.1
+	github.com/onsi/gomega v1.47.7
 	github.com/opensearch-project/opensearch-go/v4 v4.8.3
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/phuslu/log v1.0.140
@@ -234,7 +234,7 @@ require (
 	github.com/go-redsync/redsync/v4 v4.18.2 // indirect
 	github.com/go-sql-driver/mysql v1.11.0 // indirect
 	github.com/gofiber/schema v1.11.4 // indirect
-	github.com/gofiber/utils/v2 v2.6.7 // indirect
+	github.com/gofiber/utils/v2 v2.7.0 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
 	github.com/golang-sql/civil v0.0.0-20220223132316-b832511892a9 // indirect
@@ -243,7 +243,7 @@ require (
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 // indirect
+	github.com/google/pprof v0.0.0-20261228195408-5a52a5d4ca5e // indirect
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 // indirect
 	github.com/gopherjs/gopherjs v1.21.1 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
@@ -295,7 +295,7 @@ require (
 	github.com/nats-io/nuid v1.0.1 // indirect
 	github.com/nexus-rpc/nexus-proto-annotations v0.1.0 // indirect
 	github.com/nexus-rpc/sdk-go v0.8.0 // indirect
-	github.com/nwaples/rardecode/v2 v2.4.6 // indirect
+	github.com/nwaples/rardecode/v2 v2.4.7 // indirect
 	github.com/pandatix/go-abnf v0.6.0 // indirect
 	github.com/philhofer/fwd v1.2.1 // indirect
 	github.com/pierrec/lz4/v4 v4.2.0 // indirect
@@ -356,7 +356,7 @@ require (
 	github.com/xo/dburl v0.61.0 // indirect
 	github.com/xtaci/xlib-go v1.0.9 // indirect
 	github.com/xyproto/randomstring v1.2.0 // indirect
-	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
+	github.com/youmark/pkcs8 v0.0.0-20261229062344-9cfb1fd311db // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	go.etcd.io/etcd/api/v3 v3.7.5 // indirect
 	go.etcd.io/etcd/client/pkg/v3 v3.7.5 // indirect
