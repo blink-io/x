@@ -31,7 +31,7 @@ require (
 	github.com/blink-io/kratos-transport/transport/http3 v0.0.0-20260711044523-1d14c1b2d443
 	github.com/blink-io/opt v0.0.0-20250826090112-aa8ab860d240
 	github.com/bmatcuk/doublestar/v4 v4.10.9
-	github.com/brianvoe/gofakeit/v7 v7.20.6
+	github.com/brianvoe/gofakeit/v7 v7.20.7
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/carlmjohnson/requests v0.26.3
 	github.com/cenkalti/backoff/v7 v7.1.5
@@ -100,7 +100,7 @@ require (
 	github.com/mattn/go-runewidth v0.0.34
 	github.com/meilisearch/meilisearch-go v0.38.1
 	github.com/mholt/archives v0.1.5
-	github.com/miekg/dns v1.1.74
+	github.com/miekg/dns v1.1.75
 	github.com/minio/highwayhash v1.0.4
 	github.com/minio/minlz v1.3.3
 	github.com/montanaflynn/stats v0.16.2
@@ -206,7 +206,7 @@ require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
-	github.com/bodgit/sevenzip v1.6.7 // indirect
+	github.com/bodgit/sevenzip v1.6.8 // indirect
 	github.com/bodgit/windows v1.0.1 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
@@ -233,7 +233,7 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-redsync/redsync/v4 v4.18.2 // indirect
 	github.com/go-sql-driver/mysql v1.11.0 // indirect
-	github.com/gofiber/schema v1.11.4 // indirect
+	github.com/gofiber/schema v1.11.5 // indirect
 	github.com/gofiber/utils/v2 v2.7.0 // indirect
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.4.0 // indirect
@@ -243,7 +243,7 @@ require (
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261228195408-5a52a5d4ca5e // indirect
+	github.com/google/pprof v0.0.0-20261229172543-bc282936bd86 // indirect
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 // indirect
 	github.com/gopherjs/gopherjs v1.21.1 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
@@ -336,7 +336,7 @@ require (
 	github.com/stretchr/objx v0.9.0 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect
 	github.com/theparanoids/crypki v1.21.4 // indirect
-	github.com/tidwall/gjson v1.22.2 // indirect
+	github.com/tidwall/gjson v1.22.3 // indirect
 	github.com/tidwall/match v1.2.3 // indirect
 	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/tidwall/sjson v1.2.12 // indirect
