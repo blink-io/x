@@ -31,7 +31,7 @@ require (
 	github.com/blink-io/kratos-transport/transport/http3 v0.0.0-20260711044523-1d14c1b2d443
 	github.com/blink-io/opt v0.0.0-20250826090112-aa8ab860d240
 	github.com/bmatcuk/doublestar/v4 v4.10.9
-	github.com/brianvoe/gofakeit/v7 v7.20.8
+	github.com/brianvoe/gofakeit/v7 v7.20.10
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/carlmjohnson/requests v0.26.3
 	github.com/cenkalti/backoff/v7 v7.1.5
@@ -63,8 +63,8 @@ require (
 	github.com/go-test/deep v1.2.0
 	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/goccy/go-json v0.12.0
-	github.com/gofiber/contrib/v3/monitor v1.2.11
-	github.com/gofiber/contrib/v3/otel v1.4.1
+	github.com/gofiber/contrib/v3/monitor v1.3.0
+	github.com/gofiber/contrib/v3/otel v1.4.2
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/gofrs/uuid/v5 v5.5.1
 	github.com/google/flatbuffers v26.12.11+incompatible
@@ -113,7 +113,7 @@ require (
 	github.com/onsi/gomega v1.47.7
 	github.com/opensearch-project/opensearch-go/v4 v4.8.3
 	github.com/pelletier/go-toml/v2 v2.4.3
-	github.com/phuslu/log v1.0.140
+	github.com/phuslu/log v1.0.142
 	github.com/phuslu/log-contrib/grpc v0.0.0-20250309100953-cb5b9b62dd61
 	github.com/projectdiscovery/machineid v0.0.0-20250715113114-c77eb3567582
 	github.com/qiniu/qmgo v1.1.10
@@ -168,7 +168,7 @@ require (
 	github.com/valkey-io/valkey-go v1.0.81
 	github.com/valkey-io/valkey-go/valkeyhook v1.0.81
 	github.com/vmihailenco/msgpack/v5 v5.4.1
-	github.com/xtaci/kcp-go/v5 v5.7.14
+	github.com/xtaci/kcp-go/v5 v5.7.15
 	github.com/zeebo/xxh3 v1.2.1
 	github.com/zitadel/passwap v0.13.0
 	gitlab.com/greyxor/slogor v1.7.2
@@ -206,7 +206,7 @@ require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
-	github.com/bodgit/sevenzip v1.6.9 // indirect
+	github.com/bodgit/sevenzip v1.6.10 // indirect
 	github.com/bodgit/windows v1.0.1 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
@@ -245,7 +245,7 @@ require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f // indirect
 	github.com/google/shlex v0.0.0-20191202100458-e7afc7fbc510 // indirect
-	github.com/gopherjs/gopherjs v1.21.1 // indirect
+	github.com/gopherjs/gopherjs v1.21.2 // indirect
 	github.com/gorilla/mux v1.8.1 // indirect
 	github.com/gorilla/securecookie v1.1.2 // indirect
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
@@ -295,7 +295,7 @@ require (
 	github.com/nats-io/nuid v1.0.1 // indirect
 	github.com/nexus-rpc/nexus-proto-annotations v0.1.0 // indirect
 	github.com/nexus-rpc/sdk-go v0.8.0 // indirect
-	github.com/nwaples/rardecode/v2 v2.4.7 // indirect
+	github.com/nwaples/rardecode/v2 v2.4.8 // indirect
 	github.com/pandatix/go-abnf v0.6.0 // indirect
 	github.com/philhofer/fwd v1.2.1 // indirect
 	github.com/pierrec/lz4/v4 v4.2.0 // indirect
@@ -322,7 +322,7 @@ require (
 	github.com/samber/go-type-to-string v1.8.0 // indirect
 	github.com/samber/lo v1.53.0 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
-	github.com/shirou/gopsutil/v4 v4.26.11 // indirect
+	github.com/shirou/gopsutil/v4 v4.26.12 // indirect
 	github.com/shopspring/decimal v1.6.0 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
 	github.com/smarty/assertions v1.16.0 // indirect
@@ -336,7 +336,7 @@ require (
 	github.com/stretchr/objx v0.9.0 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect
 	github.com/theparanoids/crypki v1.21.4 // indirect
-	github.com/tidwall/gjson v1.22.3 // indirect
+	github.com/tidwall/gjson v1.22.4 // indirect
 	github.com/tidwall/match v1.2.3 // indirect
 	github.com/tidwall/pretty v1.4.0 // indirect
 	github.com/tidwall/sjson v1.2.14 // indirect
