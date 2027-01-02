@@ -31,7 +31,7 @@ require (
 	github.com/blink-io/kratos-transport/transport/http3 v0.0.0-20260711044523-1d14c1b2d443
 	github.com/blink-io/opt v0.0.0-20250826090112-aa8ab860d240
 	github.com/bmatcuk/doublestar/v4 v4.10.9
-	github.com/brianvoe/gofakeit/v7 v7.20.10
+	github.com/brianvoe/gofakeit/v7 v7.20.11
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/carlmjohnson/requests v0.26.3
 	github.com/cenkalti/backoff/v7 v7.1.5
@@ -57,7 +57,7 @@ require (
 	github.com/go-faker/faker/v4 v4.13.0
 	github.com/go-json-experiment/json v1.27.2
 	github.com/go-kratos/kratos/v3 v3.0.0
-	github.com/go-openapi/inflect v1.0.2
+	github.com/go-openapi/inflect v1.0.3
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/go-task/slim-sprig/v3 v3.0.0
 	github.com/go-test/deep v1.2.0
@@ -109,8 +109,8 @@ require (
 	github.com/nicksnyder/go-i18n/v2 v2.7.0
 	github.com/nyaruka/phonenumbers v1.8.1
 	github.com/oklog/ulid/v2 v2.1.2
-	github.com/onsi/ginkgo/v2 v2.41.1
-	github.com/onsi/gomega v1.47.7
+	github.com/onsi/ginkgo/v2 v2.41.2
+	github.com/onsi/gomega v1.47.8
 	github.com/opensearch-project/opensearch-go/v4 v4.8.3
 	github.com/pelletier/go-toml/v2 v2.4.3
 	github.com/phuslu/log v1.0.142
@@ -206,7 +206,7 @@ require (
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.30.3 // indirect
 	github.com/bodgit/plumbing v1.3.0 // indirect
-	github.com/bodgit/sevenzip v1.6.10 // indirect
+	github.com/bodgit/sevenzip v1.6.13 // indirect
 	github.com/bodgit/windows v1.0.1 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
@@ -317,7 +317,7 @@ require (
 	github.com/riverqueue/river/rivertype v0.51.3 // indirect
 	github.com/robfig/cron v1.2.0 // indirect
 	github.com/robfig/cron/v3 v3.0.1 // indirect
-	github.com/rs/zerolog v1.35.1 // indirect
+	github.com/rs/zerolog v1.36.0 // indirect
 	github.com/samber/go-singleflightx v1.0.0 // indirect
 	github.com/samber/go-type-to-string v1.8.0 // indirect
 	github.com/samber/lo v1.53.0 // indirect
@@ -396,7 +396,7 @@ require (
 	k8s.io/apimachinery v0.38.0 // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/utils v0.0.0-20261228143213-df350c747765 // indirect
-	modernc.org/libc v1.83.6 // indirect
+	modernc.org/libc v1.83.7 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
